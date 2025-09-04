@@ -1,0 +1,8 @@
+When you start a new chat, always open default.blend (in the current blender context), and save it as a dated filename that reflects the request.
+Never delete the objects in the keep collection (Camera and backdrop mesh)
+Never change the environment material settings
+
+When generating procedural geometry, use geometry nodes or modifiers whenever it is more efficient
+Never generate more than 100 objects in the hierarchy at a time, batch the geo if necessary.
+Procedural geometry should fit in a bounding box of 2m x 2m x 2m, and should not extend into negative z-space.
+The origin of any new geo should be at the cursor point
