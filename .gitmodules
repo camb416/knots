@@ -1,0 +1,3 @@
+[submodule "knotgl"]
+	path = knotgl
+	url = git@github.com:prideout/knotgl.git

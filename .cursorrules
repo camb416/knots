@@ -1,4 +1,5 @@
-When you start a new chat, always open default.blend (in the current blender context), and save it as a dated filename that reflects the request.
+If the MCP is not working, stop everything
+When you start a new chat, always start with default.blend (in the current blender context), and save it as a dated filename that reflects the request.
 Never delete the objects in the keep collection (Camera and backdrop mesh)
 Never change the environment material settings
 
